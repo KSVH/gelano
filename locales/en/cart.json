@@ -1,0 +1,25 @@
+{
+    "title": "Cart",
+    "count": "{{count}} item",
+    "count_plural": "{{count}} items",
+    "backend": {
+        "fm": "FileMaker",
+        "4d": "4D"
+    },
+    "empty": "Your cart is empty.",
+    "status": {
+        "reserved": "reserved"
+    },
+    "total": "Total price",
+    "confirm": "Confirm order",
+    "alerts": {
+        "title": "Order"
+    },
+    "errors": {
+        "load": "Failed to load",
+        "confirm": "Confirmation failed"
+    },
+    "success": {
+        "confirmed": "Confirmed!"
+    }
+}

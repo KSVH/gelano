@@ -1,0 +1,26 @@
+{
+    "header": {
+        "title": "Mouvements de stock",
+        "subtitle": "Historique des transactions {{backend}}"
+    },
+    "toolbar": {
+        "refresh": "Rafraîchir",
+        "movements": "mouvements"
+    },
+    "list": {
+        "empty": "Aucun mouvement trouvé",
+        "units": "{{qty}} unités"
+    },
+    "actions": {
+        "more": "Voir plus"
+    },
+    "kinds": {
+        "IN": "Entrée",
+        "OUT": "Sortie",
+        "RESERVE": "Réservation",
+        "CORRECTION": "Correction"
+    },
+    "common": {
+        "back": "Retour"
+    }
+}

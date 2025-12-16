@@ -1,0 +1,35 @@
+{
+  "welcome": "Bienvenue sur",
+  "brand": {
+    "4d": "Version 4D",
+    "fm": "Version FileMaker"
+  },
+  "language": {
+    "fr": "Français",
+    "en": "English"
+  },
+  "backend": {
+    "4d": "4D",
+    "fm": "FileMaker"
+  },
+  "userId": {
+    "label": "Identifiant",
+    "placeholder": "Votre nom d'utilisateur"
+  },
+  "password": {
+    "label": "Mot de passe",
+    "placeholder": "Votre mot de passe"
+  },
+  "actions": {
+    "signIn": "Se connecter",
+    "testConnection": "Tester la connexion"
+  },
+  "alerts": {
+    "errorTitle": "Erreur",
+    "networkTitle": "Erreur réseau"
+  },
+  "errors": {
+    "invalidCredentials": "Identifiants invalides",
+    "fmHostMissing": "Host non configuré (EXPO_PUBLIC_FM_HOST manquant)."
+  }
+}

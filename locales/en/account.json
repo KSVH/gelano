@@ -1,0 +1,35 @@
+{
+    "title": "My Account",
+    "fields": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "email": "Email",
+        "userId": "User ID",
+        "isAdmin": "Administrator"
+    },
+    "values": {
+        "yes": "Yes",
+        "no": "No",
+        "dash": "—"
+    },
+    "actions": {
+        "edit": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "close": "Close"
+    },
+    "placeholders": {
+        "firstName": "Enter first name…",
+        "lastName": "Enter last name…",
+        "email": "Enter email…"
+    },
+    "alerts": {
+        "updated": "Profile updated.",
+        "nothingChanged": "Nothing changed.",
+        "title": "Profile"
+    },
+    "errors": {
+        "load": "Could not load the profile.",
+        "update": "Could not save your changes."
+    }
+}

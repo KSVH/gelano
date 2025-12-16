@@ -1,0 +1,26 @@
+{
+    "header": {
+        "title": "Stock movements",
+        "subtitle": "History of {{backend}} transactions"
+    },
+    "toolbar": {
+        "refresh": "Refresh",
+        "movements": "movements"
+    },
+    "list": {
+        "empty": "No movement found",
+        "units": "{{qty}} units"
+    },
+    "actions": {
+        "more": "Load more"
+    },
+    "kinds": {
+        "IN": "Inbound",
+        "OUT": "Outbound",
+        "RESERVE": "Reserved",
+        "CORRECTION": "Adjustment"
+    },
+    "common": {
+        "back": "Back"
+    }
+}

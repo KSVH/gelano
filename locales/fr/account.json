@@ -1,0 +1,35 @@
+{
+    "title": "Mon compte",
+    "fields": {
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "email": "Email",
+        "userId": "Identifiant",
+        "isAdmin": "Administrateur"
+    },
+    "values": {
+        "yes": "Oui",
+        "no": "Non",
+        "dash": "—"
+    },
+    "actions": {
+        "edit": "Modifier",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "close": "Fermer"
+    },
+    "placeholders": {
+        "firstName": "Saisir le prénom…",
+        "lastName": "Saisir le nom…",
+        "email": "Saisir l’email…"
+    },
+    "alerts": {
+        "updated": "Profil mis à jour.",
+        "nothingChanged": "Aucun changement.",
+        "title": "Profil"
+    },
+    "errors": {
+        "load": "Impossible de charger le profil.",
+        "update": "Impossible d’enregistrer les modifications."
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Paramètres",
+  "language": {
+    "label": "Langue",
+    "fr": "Français",
+    "en": "English"
+  },
+  "backendChoice": "Choix de la source de données",
+  "backend": {
+    "fourd": "4D",
+    "fm": "FileMaker"
+  },
+  "backendNote": "Le changement ferme la session active et vous redirige vers l’écran de connexion pour vous authentifier sur la nouvelle source."
+}

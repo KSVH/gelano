@@ -1,29 +1,69 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { useFonts } from 'expo-font';
+import { Colors } from '@/constants/Colors';
+import { DefaultTheme, ThemeProvider } from '@react-navigation/native';
 import { Stack } from 'expo-router';
+import * as SecureStore from 'expo-secure-store';
 import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
+import React from 'react';
+import { SafeAreaProvider } from "react-native-safe-area-context";
+import i18n, { initI18n } from '../188n'; // même instance
 
-import { useColorScheme } from '@/hooks/useColorScheme';
+
+initI18n(); // ✅ une seule fois dans toute l’app
+
+function makeNavTheme() {
+  const c = Colors.light;
+  return {
+    ...DefaultTheme,
+    colors: {
+      ...DefaultTheme.colors,
+      primary: c.tint,
+      background: c.background,
+      card: c.card,
+      text: c.text,
+      border: c.border,
+      notification: c.tint,
+    },
+  };
+}
 
 export default function RootLayout() {
-  const colorScheme = useColorScheme();
-  const [loaded] = useFonts({
-    SpaceMono: require('../assets/fonts/SpaceMono-Regular.ttf'),
-  });
+  const navTheme = makeNavTheme();
+  const [ready, setReady] = React.useState(false);
 
-  if (!loaded) {
-    // Async font loading only occurs in development.
-    return null;
+  // Bootstrap langue AVANT rendu (évite le flash de mauvaise langue)
+  React.useEffect(() => {
+    (async () => {
+      try {
+        const saved = (await SecureStore.getItemAsync('lang')) as 'fr' | 'en' | null;
+        const next = saved === 'en' ? 'en' : 'fr';
+        if (i18n.language !== next) await i18n.changeLanguage(next);
+      } finally {
+        setReady(true);
+      }
+    })();
+  }, []);
+
+  if (!ready) {
+    return <StatusBar style="dark" backgroundColor={Colors.light.background} />; // écran vide court
   }
 
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="+not-found" />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
+    <SafeAreaProvider>
+      <ThemeProvider value={navTheme}>
+        <Stack
+          screenOptions={{
+            contentStyle: { backgroundColor: Colors.light.background },
+            headerStyle: { backgroundColor: Colors.light.card },
+            headerTintColor: Colors.light.text,
+          }}
+        >
+          <Stack.Screen name="index" options={{ headerShown: false }} />
+          <Stack.Screen name="login" options={{ headerShown: false }} />
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen name="+not-found" />
+        </Stack>
+        <StatusBar style="dark" backgroundColor={Colors.light.background} />
+      </ThemeProvider>
+    </SafeAreaProvider>
   );
 }

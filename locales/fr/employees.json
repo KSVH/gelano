@@ -1,0 +1,39 @@
+{
+    "title": "Employés",
+    "count": "{{count}} employé",
+    "count_plural": "{{count}} employés",
+    "backend": {
+        "fm": "FileMaker",
+        "4d": "4D"
+    },
+    "searchPlaceholder": "Rechercher un employé",
+    "sort": {
+        "az": "A-Z",
+        "za": "Z-A"
+    },
+    "empty": "Aucun employé.",
+    "modal": {
+        "new": "Nouvel employé",
+        "edit": "Modifier l’employé"
+    },
+    "fields": {
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "birthday": "Date de naissance",
+        "birthdayPlaceholder": "YYYY-MM-DD"
+    },
+    "actions": {
+        "save": "Enregistrer",
+        "close": "Fermer",
+        "delete": "Supprimer"
+    },
+    "labels": {
+        "birth": "Naissance :",
+        "yearsSuffix": "ans"
+    },
+    "errors": {
+        "generic": "Erreur",
+        "delete": "Suppression impossible",
+        "save": "Sauvegarde impossible"
+    }
+}

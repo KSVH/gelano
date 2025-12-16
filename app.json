@@ -1,15 +1,57 @@
 {
   "expo": {
-    "name": "react-4D-expo",
+    "name": "Gelano",
     "slug": "react-4D-expo",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "react4dexpo",
+    "icon": "./assets/images/9047.png",
+    "scheme": "gelano",
+    "owner": "kshmr51",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/9047.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3179ef",
+      "dark": {
+        "image": "./assets/images/9047.png",
+        "backgroundColor": "#3179ef"
+      }
+    },
+    "extra": {
+      "EXPO_PUBLIC_FM_LAYOUT_STOCKMOVE": "StockMove",
+      "EXPO_PUBLIC_FM_LAYOUT_ORDER": "Order",
+      "EXPO_PUBLIC_FM_LAYOUT_ORDERLINE": "OrderLine",
+      "EXPO_PUBLIC_FM_LAYOUT_PRODUCT": "Product",
+      "EXPO_PUBLIC_FM_DATE_FORMAT": "MM/dd/yyyy",
+      "EXPO_PUBLIC_FM_DB": "Gestion",
+      "EXPO_PUBLIC_FM_LAYOUT_USERS": "WebUsers",
+      "FM_API_USER": "applicationDataAPI",
+      "FM_API_PASS": "c@m1ll3",
+      "EXPO_PUBLIC_DEBUG_STOCK": "1",
+      "EXPO_PUBLIC_OAUTH_PROVIDER": "Google",
+      "EXPO_PUBLIC_OAUTH_RETURN_BASE": "https://fm-oauth-bridge.gelano.workers.dev",
+      "EXPO_PUBLIC_APP_SCHEME": "gelano",
+      "router": {},
+      "eas": {
+        "projectId": "e73a28dd-6e17-4161-a494-c2780b930b8b"
+      }
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSExceptionDomains": {
+            "fms2024.reims.t2l.fr": {
+              "NSIncludesSubdomains": true,
+              "NSExceptionAllowsInsecureHTTPLoads": false,
+              "NSExceptionRequiresForwardSecrecy": false,
+              "bundleIdentifier": "com.acme.gelano",
+              "package": "com.acme.gelano"
+            }
+          }
+        }
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -25,18 +67,17 @@
     },
     "plugins": [
       "expo-router",
-      [
-        "expo-splash-screen",
-        {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
-        }
-      ]
+      "expo-splash-screen",
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e73a28dd-6e17-4161-a494-c2780b930b8b"
     }
   }
 }

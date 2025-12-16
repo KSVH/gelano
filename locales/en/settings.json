@@ -1,0 +1,14 @@
+{
+  "title": "Settings",
+  "language": {
+    "label": "Language",
+    "fr": "French",
+    "en": "English"
+  },
+  "backendChoice": "Data source",
+  "backend": {
+    "fourd": "4D",
+    "fm": "FileMaker"
+  },
+  "backendNote": "Switching closes the current session and takes you back to the login screen so you can authenticate on the new source."
+}

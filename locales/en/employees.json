@@ -1,0 +1,39 @@
+{
+    "title": "Employees",
+    "count": "{{count}} employee",
+    "count_plural": "{{count}} employees",
+    "backend": {
+        "fm": "FileMaker",
+        "4d": "4D"
+    },
+    "searchPlaceholder": "Search an employee",
+    "sort": {
+        "az": "A-Z",
+        "za": "Z-A"
+    },
+    "empty": "No employees.",
+    "modal": {
+        "new": "New employee",
+        "edit": "Edit employee"
+    },
+    "fields": {
+        "firstName": "First name",
+        "lastName": "Last name",
+        "birthday": "Birth date",
+        "birthdayPlaceholder": "YYYY-MM-DD"
+    },
+    "actions": {
+        "save": "Save",
+        "close": "Close",
+        "delete": "Delete"
+    },
+    "labels": {
+        "birth": "Birth:",
+        "yearsSuffix": "y"
+    },
+    "errors": {
+        "generic": "Error",
+        "delete": "Delete failed",
+        "save": "Save failed"
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "title": "Panier",
+    "count": "{{count}} article",
+    "count_plural": "{{count}} articles",
+    "backend": {
+        "fm": "FileMaker",
+        "4d": "4D"
+    },
+    "empty": "Votre panier est vide.",
+    "status": {
+        "reserved": "réservé"
+    },
+    "total": "Prix total",
+    "confirm": "Confirmer la commande",
+    "alerts": {
+        "title": "Commande"
+    },
+    "errors": {
+        "load": "Chargement impossible",
+        "confirm": "Échec de la confirmation"
+    },
+    "success": {
+        "confirmed": "Confirmée !"
+    }
+}

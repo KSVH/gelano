@@ -1,0 +1,31 @@
+{
+    "title": "Products",
+    "count": "{{count}} item",
+    "count_plural": "{{count}} items",
+    "backend": {
+        "fm": "FileMaker",
+        "4d": "4D"
+    },
+    "searchPlaceholder": "Search a product…",
+    "empty": "No products",
+    "badges": {
+        "inactive": "Inactive",
+        "outOfStockFm": "Unavailable",
+        "outOfStock4d": "Out of stock"
+    },
+    "labels": {
+        "stock": "Stock:"
+    },
+    "alerts": {
+        "inactiveTitle": "Inactive product",
+        "inactiveMsg": "This product is not available for ordering.",
+        "oosTitle": "Out of stock",
+        "oosMsg": "Insufficient stock.",
+        "cartTitle": "Cart",
+        "cartAddError": "Unable to add to cart"
+    },
+    "errors": {
+        "generic": "Error",
+        "prefix": "Error:"
+    }
+}

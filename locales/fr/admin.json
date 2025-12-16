@@ -1,0 +1,66 @@
+{
+  "common": {
+    "error": "Erreur",
+    "cancel": "Annuler",
+    "ok": "OK",
+    "openSettings": "Ouvrir Réglages"
+  },
+  "header": {
+    "title": "Administration",
+    "subtitle": "Produits & visibilité • {{backend}}"
+  },
+  "search": {
+    "placeholder": "Rechercher (nom, SKU)"
+  },
+  "seg": {
+    "all": "Tous",
+    "active": "Actifs",
+    "inactive": "Inactifs"
+  },
+  "list": {
+    "skuAndPrice": "SKU {{sku}} • {{price}} €",
+    "stock": "Stock : {{count}}",
+    "outOfStock": "Rupture",
+    "active": "Actif",
+    "inactive": "Inactif"
+  },
+  "empty": {
+    "none": "Aucun produit"
+  },
+  "actions": {
+    "edit": "Modifier",
+    "close": "Fermer",
+    "save": "Enregistrer"
+  },
+  "edit": {
+    "title": "Modifier le produit"
+  },
+  "image": {
+    "title": "Image",
+    "choose": "Choisir",
+    "delete": "Supprimer",
+    "takePhoto": "Prendre une photo",
+    "pick": "Choisir dans la photothèque",
+    "permission": {
+      "mediaTitle": "Permission requise",
+      "mediaBody": "Autorisez l'accès aux photos pour choisir une image.",
+      "cameraTitle": "Permission caméra",
+      "cameraBody": "Autorisez l'accès à l'appareil photo pour prendre une image."
+    }
+  },
+  "form": {
+    "name": "Nom",
+    "namePh": "Saisir le nom",
+    "sku": "SKU",
+    "skuPh": "ABC123",
+    "price": "Prix",
+    "pricePh": "12,90",
+    "active": "Actif"
+  },
+  "errors": {
+    "load": "Chargement impossible",
+    "adminLoad": "Chargement admin impossible",
+    "update": "Mise à jour impossible",
+    "save": "Sauvegarde impossible"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "common": {
+    "error": "Error",
+    "cancel": "Cancel",
+    "ok": "OK",
+    "openSettings": "Open Settings"
+  },
+  "header": {
+    "title": "Administration",
+    "subtitle": "Products & Visibility • {{backend}}"
+  },
+  "search": {
+    "placeholder": "Search (name, SKU)"
+  },
+  "seg": {
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "list": {
+    "skuAndPrice": "SKU {{sku}} • {{price}} €",
+    "stock": "Stock: {{count}}",
+    "outOfStock": "Out of stock",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "empty": {
+    "none": "No products"
+  },
+  "actions": {
+    "edit": "Edit",
+    "close": "Close",
+    "save": "Save"
+  },
+  "edit": {
+    "title": "Edit product"
+  },
+  "image": {
+    "title": "Image",
+    "choose": "Choose",
+    "delete": "Delete",
+    "takePhoto": "Take a photo",
+    "pick": "Choose from library",
+    "permission": {
+      "mediaTitle": "Permission required",
+      "mediaBody": "Allow photo library access to choose an image.",
+      "cameraTitle": "Camera permission",
+      "cameraBody": "Allow camera access to take a picture."
+    }
+  },
+  "form": {
+    "name": "Name",
+    "namePh": "Enter the name",
+    "sku": "SKU",
+    "skuPh": "ABC123",
+    "price": "Price",
+    "pricePh": "12.90",
+    "active": "Active"
+  },
+  "errors": {
+    "load": "Unable to load",
+    "adminLoad": "Unable to load admin data",
+    "update": "Update failed",
+    "save": "Save failed"
+  }
+}
