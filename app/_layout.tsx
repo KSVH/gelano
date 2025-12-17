@@ -1,14 +1,12 @@
-import { Colors } from '@/constants/Colors';
-import { DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { Stack } from 'expo-router';
-import * as SecureStore from 'expo-secure-store';
-import { StatusBar } from 'expo-status-bar';
-import React from 'react';
+import { Colors } from "@/constants/Colors";
+import { DefaultTheme, ThemeProvider } from "@react-navigation/native";
+import { Stack } from "expo-router";
+import * as SecureStore from "expo-secure-store";
+import { StatusBar } from "expo-status-bar";
+import React from "react";
+import { Platform } from "react-native";
 import { SafeAreaProvider } from "react-native-safe-area-context";
-import i18n, { initI18n } from '../188n'; // même instance
-
-
-initI18n(); // ✅ une seule fois dans toute l’app
+import i18n from "../188n";
 
 function makeNavTheme() {
   const c = Colors.light;
@@ -30,21 +28,35 @@ export default function RootLayout() {
   const navTheme = makeNavTheme();
   const [ready, setReady] = React.useState(false);
 
-  // Bootstrap langue AVANT rendu (évite le flash de mauvaise langue)
   React.useEffect(() => {
+    let cancelled = false;
+
     (async () => {
       try {
-        const saved = (await SecureStore.getItemAsync('lang')) as 'fr' | 'en' | null;
-        const next = saved === 'en' ? 'en' : 'fr';
-        if (i18n.language !== next) await i18n.changeLanguage(next);
+        if (Platform.OS !== "web") {
+          const saved = (await SecureStore.getItemAsync("lang")) as "fr" | "en" | null;
+          const next = saved ?? "fr"; // fallback safe
+          if (!cancelled && i18n.language !== next) {
+            await i18n.changeLanguage(next);
+          }
+        }
       } finally {
-        setReady(true);
+        if (!cancelled) setReady(true);
       }
     })();
+
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   if (!ready) {
-    return <StatusBar style="dark" backgroundColor={Colors.light.background} />; // écran vide court
+    return (
+      <StatusBar
+        style="dark"
+        backgroundColor={Colors.light.background}
+      />
+    );
   }
 
   return (
@@ -62,7 +74,10 @@ export default function RootLayout() {
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="+not-found" />
         </Stack>
-        <StatusBar style="dark" backgroundColor={Colors.light.background} />
+        <StatusBar
+          style="dark"
+          backgroundColor={Colors.light.background}
+        />
       </ThemeProvider>
     </SafeAreaProvider>
   );

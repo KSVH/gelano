@@ -4,7 +4,7 @@ import Constants from "expo-constants";
 import { LinearGradient } from "expo-linear-gradient";
 import { router } from "expo-router";
 import * as SecureStore from "expo-secure-store";
-import React, { forwardRef, useEffect, useMemo, useRef, useState } from "react";
+import { forwardRef, useEffect, useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import {
   Alert,
@@ -102,11 +102,11 @@ export default function Login() {
 
   const fmCfg: FMConfig = {
     kind: "fm",
-    host: getExtra<string>("EXPO_PUBLIC_FM_HOST", "")!,
-    db: getExtra<string>("EXPO_PUBLIC_FM_DB", "Gestion")!,
-    layoutUsers: getExtra<string>("EXPO_PUBLIC_FM_LAYOUT_USERS", "WebUsers")!,
-    apiUser: getExtra<string>("FM_API_USER", ""),
-    apiPass: getExtra<string>("FM_API_PASS", ""),
+    host: process.env.EXPO_PUBLIC_FM_HOST ?? "",
+    db: process.env.EXPO_PUBLIC_FM_DB ?? "Gestion",
+    layoutUsers: process.env.EXPO_PUBLIC_FM_LAYOUT_USERS ?? "WebUsers",
+    apiUser: process.env.FM_API_USER ?? "",
+    apiPass: process.env.FM_API_PASS ?? "",
   };
 
   // init backend + langue persistées
@@ -254,6 +254,8 @@ export default function Login() {
     try {
       if (!fmCfg.host) {
         Alert.alert("Ping FM", t("errors.fmHostMissing"));
+        Alert.alert("FM_HOST =", fmCfg.host);
+        Alert.alert("FM_HOST process =", process.env.EXPO_PUBLIC_FM_HOST);
         return;
       }
       const url = `${fmCfg.host}/fmi/data/vLatest/productInfo`;
