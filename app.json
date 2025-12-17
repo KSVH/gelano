@@ -19,18 +19,12 @@
       }
     },
     "extra": {
-      "EXPO_PUBLIC_FM_LAYOUT_STOCKMOVE": "StockMove",
-      "EXPO_PUBLIC_FM_LAYOUT_ORDER": "Order",
-      "EXPO_PUBLIC_FM_LAYOUT_ORDERLINE": "OrderLine",
-      "EXPO_PUBLIC_FM_LAYOUT_PRODUCT": "Product",
-      "EXPO_PUBLIC_FM_DATE_FORMAT": "MM/dd/yyyy",
+      "EXPO_PUBLIC_FM_HOST": "https://fms2024.reims.t2l.fr",
       "EXPO_PUBLIC_FM_DB": "Gestion",
       "EXPO_PUBLIC_FM_LAYOUT_USERS": "WebUsers",
-      "FM_API_USER": "applicationDataAPI",
-      "FM_API_PASS": "c@m1ll3",
+      "EXPO_PUBLIC_FM_API_USER": "applicationDataAPI",
+      "EXPO_PUBLIC_FM_API_PASS": "c@m1ll3",
       "EXPO_PUBLIC_DEBUG_STOCK": "1",
-      "EXPO_PUBLIC_OAUTH_PROVIDER": "Google",
-      "EXPO_PUBLIC_OAUTH_RETURN_BASE": "https://fm-oauth-bridge.gelano.workers.dev",
       "EXPO_PUBLIC_APP_SCHEME": "gelano",
       "router": {},
       "eas": {

@@ -105,8 +105,8 @@ export default function Login() {
     host: getExtra<string>("EXPO_PUBLIC_FM_HOST", "")!,
     db: getExtra<string>("EXPO_PUBLIC_FM_DB", "Gestion")!,
     layoutUsers: getExtra<string>("EXPO_PUBLIC_FM_LAYOUT_USERS", "WebUsers")!,
-    apiUser: getExtra<string>("FM_API_USER", ""),
-    apiPass: getExtra<string>("FM_API_PASS", ""),
+    apiUser: getExtra<string>("EXPO_PUBLIC_FM_API_USER", ""),
+    apiPass: getExtra<string>("EXPO_PUBLIC_FM_API_PASS", ""),
   };
 
   // init backend + langue persistées

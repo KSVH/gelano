@@ -53,8 +53,8 @@ async function ensureConfig(): Promise<LoginConfig> {
     const host = getExtra<string>("EXPO_PUBLIC_FM_HOST", "")!;
     const db = getExtra<string>("EXPO_PUBLIC_FM_DB", "Gestion")!;
     const layoutUsers = getExtra<string>("EXPO_PUBLIC_FM_LAYOUT_USERS", "WebUsers")!;
-    const apiUser = getExtra<string>("FM_API_USER", "")!;
-    const apiPass = getExtra<string>("FM_API_PASS", "")!;
+    const apiUser = getExtra<string>("EXPO_PUBLIC_FM_API_USER", "")!;
+    const apiPass = getExtra<string>("EXPO_PUBLIC_FM_API_PASS", "")!;
     CFG = { kind: "fm", host, db, layoutUsers, apiUser, apiPass };
   } else {
     CFG = { kind: "4d", baseUrl: BASE };
